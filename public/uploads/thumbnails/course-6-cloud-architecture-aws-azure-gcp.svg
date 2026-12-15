@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0284C7" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.02" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)" />
+  <circle cx="680" cy="95" r="140" fill="url(#glow)" />
+  <circle cx="110" cy="390" r="110" fill="url(#glow)" />
+  <rect x="44" y="42" width="160" height="34" rx="17" fill="rgba(255,255,255,0.16)" />
+  <text x="64" y="64" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">100% FREE COURSE</text>
+  <text x="46" y="135" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="600" fill="rgba(255,255,255,0.86)">Cloud Computing (AWS, Azure, Google Cloud)</text>
+  <text x="46" y="205" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="800" fill="#FFFFFF">Cloud Architecture: AWS, Azure &amp; GCP</text>
+  <rect x="46" y="250" width="90" height="6" rx="3" fill="#FFFFFF" opacity="0.7" />
+  <rect x="46" y="348" width="230" height="48" rx="12" fill="rgba(15,23,42,0.45)" stroke="rgba(255,255,255,0.22)" />
+  <text x="68" y="378" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">SkillSphere Academy</text>
+</svg>
